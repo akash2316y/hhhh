@@ -1,0 +1,24 @@
+# --- For-Bot-Working --------- #
+TgCrypto 
+pyromod==1.5
+
+# --- For-Database ------------ #
+pymongo 
+dnspython 
+motor  # Async driver for MongoDB
+
+# --- For-Web-Response ------- #
+aiohttp 
+
+# --- Advance-Format --- #
+pyrofork          # ONLY pyrofork (do not install 'pyrogram' next to it: it rejects new channel ids like -1003941541046)
+
+# --- Shortener / Premium ------ #
+cryptography
+qrcode[pil]
+
+# --- Auto post (user session) --- #
+# (pyrogram/pyrofork + TgCrypto above already cover the user session)
+
+# --- .env support ------------- #
+python-dotenv
